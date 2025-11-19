@@ -1,0 +1,91 @@
+{
+  "wake_word": "джарвис",
+  "custom_wake": "",
+  "openai_key": "",
+  "openrouter_key": "",
+  "openrouter_model": "deepseek/deepseek-chat-v3-0324",
+  "ai_provider": "openai",
+  "mic_device": "",
+  "wake_beep": "Мы подключены и готовы [vocals].mp3",
+  "insult_sound": "Очень тонкое замечание сэр.wav",
+  "weather_api": "none",
+  "weather_city": "Москва",
+  "telegram_bot_token": "",
+  "telegram_default_password": "",
+  "custom_commands": [
+    {
+      "trigger": "open code",
+      "action": "run_command",
+      "param": "\"C:\\Users\\User\\AppData\\Local\\Programs\\Microsoft VS Code\""
+    },
+    {
+      "trigger": "java",
+      "action": "open_url",
+      "param": "\"C:\\Users\\User\\AppData\\Local\\Programs\\Microsoft VS Code\""
+    }
+  ],
+  "telegram_setup_shown": false,
+  "energy_threshold": 100,
+  "speech_engine": "google",
+  "vosk_language": "ru",
+  "vosk_model_path": "",
+  "notification_sounds": {
+    "email": "",
+    "message": "",
+    "system": "",
+    "default": ""
+  },
+  "monitor_notifications": true,
+  "presentation_styles": {
+    "default": {
+      "title_color": "#2E86AB",
+      "content_color": "#333333",
+      "background_color": "#FFFFFF",
+      "font_family_title": "Cascadia Code",
+      "font_family_subtitle": "Calibri",
+      "font_family_header": "Arial Black",
+      "font_family_content": "Roboto"
+    },
+    "dark": {
+      "title_color": "#FFFFFF",
+      "content_color": "#CCCCCC",
+      "background_color": "#2C3E50",
+      "header_color": "#333333",
+      "font_family_title": "Cascadia Code",
+      "font_family_subtitle": "Calibri",
+      "font_family_header": "Arial Black",
+      "font_family_content": "Roboto"
+    },
+    "professional": {
+      "title_color": "#2C3E50",
+      "content_color": "#34495E",
+      "background_color": "#ECF0F1",
+      "font_family_title": "Cascadia Code",
+      "font_family_subtitle": "Calibri",
+      "font_family_header": "Arial Black",
+      "font_family_content": "Roboto"
+    },
+    "modern": {
+      "title_color": "#E74C3C",
+      "content_color": "#2C3E50",
+      "background_color": "#F8F9F9",
+      "font_family_title": "Cascadia Code",
+      "font_family_subtitle": "Calibri",
+      "font_family_header": "Arial Black",
+      "font_family_content": "Roboto"
+    },
+    "green": {
+      "title_color": "#27AE60",
+      "content_color": "#2C3E50",
+      "background_color": "#EAFAF1",
+      "font_family_title": "Cascadia Code",
+      "font_family_subtitle": "Calibri",
+      "font_family_header": "Arial Black",
+      "font_family_content": "Roboto"
+    }
+  },
+  "current_presentation_style": "green",
+  "default_slide_count": 7,
+  "title_slide_text": "",
+  "config_version": "1.2"
+}
